@@ -45,7 +45,7 @@ export class LayoutService {
         primary: 'emerald',
         surface: null,
         darkTheme: false,
-        menuMode: 'slim',
+        menuMode: 'slim', // type menuMode = 'static' | 'overlay' | 'slim-plus' | 'slim'
         layoutTheme: 'colorScheme'
     };
 
