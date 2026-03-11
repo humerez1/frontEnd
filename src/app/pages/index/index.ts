@@ -4,7 +4,7 @@ import { Component } from "@angular/core";
     selector: 'app-index',
     standalone: true,
     imports: [],
-    template: `Estoy aqui`,
+    template: ``,
     host: {
         class: 'grid grid-cols-12 gap-8 mb-4'
     },

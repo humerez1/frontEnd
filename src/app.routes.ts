@@ -7,6 +7,15 @@ export const appRoutes: Routes = [
         component: AppLayout,
         children: [
             { path: '', data: { breadcrumb: 'Index' }, loadComponent:() => import('@/pages/index/index').then(c => c.Index) },
+        ]
+    }
+];
+/*[
+    {
+        path: '',
+        component: AppLayout,
+        children: [
+            { path: '', data: { breadcrumb: 'Index' }, loadComponent:() => import('@/pages/index/index').then(c => c.Index) },
             // { path: '', data: { breadcrumb: 'Saas Dashboard' }, loadComponent:() => import('@/pages/dashboard/saasdashboard').then(c => c.SaasDashboard)},
             { path: 'dashboard-sales', data: { breadcrumb: 'Sales Dashboard' },loadComponent:() => import('@/pages/dashboard/salesdashboard').then(c => c.SalesDashboard) },
             { path: 'uikit', data: { breadcrumb: 'UI Kit' }, loadChildren: () => import('@/pages/uikit/uikit.routes') },
@@ -22,4 +31,4 @@ export const appRoutes: Routes = [
     { path: 'landing', loadComponent:() => import('@/pages/landing/landing').then(c => c.Landing) },
     { path: 'notfound', loadComponent:() => import('@/pages/notfound/notfound').then(c => c.Notfound) },
     { path: '**', redirectTo: '/notfound' }
-];
+];*/
