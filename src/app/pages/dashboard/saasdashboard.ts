@@ -12,8 +12,10 @@ import { MonthlyRecurringWidget } from './components/sass/monthlyrecurringwidget
 @Component({
     selector: 'app-saas-dashboard',
     standalone: true,
-    imports: [StatsSaasWidget, AcquisitionOverviewWidget, LatestCustomerWidget, ProfileWidget, TrialsLeadsWidget, LeadsByRoleWidget, RecentBlogPostWidget, TimelineWidget, MonthlyRecurringWidget],
-    template: `
+    imports: [],
+    /*imports: [StatsSaasWidget, AcquisitionOverviewWidget, LatestCustomerWidget, ProfileWidget, TrialsLeadsWidget, LeadsByRoleWidget, RecentBlogPostWidget, TimelineWidget, MonthlyRecurringWidget],*/
+    template: ``,
+    /*template: `
         <stats-saas-widget />
         <acquisition-overview-widget />
 
@@ -43,7 +45,7 @@ import { MonthlyRecurringWidget } from './components/sass/monthlyrecurringwidget
         <div class="col-span-12 xl:col-span-6">
             <monthly-recurring-widget />
         </div>
-    `,
+    `,*/
     host: {
         class: 'grid grid-cols-12 gap-8 mb-4'
     }

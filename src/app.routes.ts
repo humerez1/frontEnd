@@ -6,7 +6,8 @@ export const appRoutes: Routes = [
         path: '',
         component: AppLayout,
         children: [
-            { path: '', data: { breadcrumb: 'Saas Dashboard' }, loadComponent:() => import('@/pages/dashboard/saasdashboard').then(c => c.SaasDashboard)},
+            { path: '', data: { breadcrumb: 'Index' }, loadComponent:() => import('@/pages/index/index').then(c => c.Index) },
+            // { path: '', data: { breadcrumb: 'Saas Dashboard' }, loadComponent:() => import('@/pages/dashboard/saasdashboard').then(c => c.SaasDashboard)},
             { path: 'dashboard-sales', data: { breadcrumb: 'Sales Dashboard' },loadComponent:() => import('@/pages/dashboard/salesdashboard').then(c => c.SalesDashboard) },
             { path: 'uikit', data: { breadcrumb: 'UI Kit' }, loadChildren: () => import('@/pages/uikit/uikit.routes') },
             { path: 'documentation', data: { breadcrumb: 'Documentation' },loadComponent:() => import('@/pages/documentation/documentation').then(c => c.Documentation) },

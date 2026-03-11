@@ -22,7 +22,7 @@ export class AppMenu {
 
     @ViewChild('menuContainer') menuContainer!: ElementRef;
     // Here we define the menu model with all the menu items and their properties
-    model: MenuItem[] = [
+    model: MenuItem[] = []/*[
         {
             label: 'Dashboard',
             icon: 'pi pi-home',
@@ -449,5 +449,5 @@ export class AppMenu {
                 }
             ]
         }
-    ]
+    ]*/
 }

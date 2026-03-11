@@ -16,8 +16,10 @@ import { CommonModule } from '@angular/common';
 @Component({
     selector: 'app-sales-dashboard',
     standalone: true,
-    imports: [CommonModule, BonjourWidget, StatsSalesWidget, StoreOverviewWidget, RecentSalesWidget, LiveSupportWidget, RevenueStreamWidget, SalesChannelsWidget, OptimizingWidget, BestSellersWidget, CustomerStoriesWidget, PotentialInfluencersWidget],
-    template: `
+    imports: [],
+    /*imports: [CommonModule, BonjourWidget, StatsSalesWidget, StoreOverviewWidget, RecentSalesWidget, LiveSupportWidget, RevenueStreamWidget, SalesChannelsWidget, OptimizingWidget, BestSellersWidget, CustomerStoriesWidget, PotentialInfluencersWidget],*/
+    template: ``,
+    /*template: `
         <div class="col-span-12">
             <bonjour-widget />
         </div>
@@ -60,7 +62,7 @@ import { CommonModule } from '@angular/common';
                 <potential-influencers-widget />
             </div>
         </div>
-    `,
+    `,*/
     host: {
         class: 'grid grid-cols-12 gap-8 mb-4'
     },
