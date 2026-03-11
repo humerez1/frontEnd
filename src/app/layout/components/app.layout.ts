@@ -21,7 +21,7 @@ import {AppSidebar} from "./app.sidebar";
             <div class="layout-content-wrapper">
                 <div class="layout-content">
                     <div class="layout-content-inner">
-                        <nav app-breadcrumb></nav>
+                        <nav app-breadcrumb></nav> <!-- Breadcrumb Listado de rutas activas -->
                         <router-outlet></router-outlet>
                         <div app-footer></div>
                     </div>
