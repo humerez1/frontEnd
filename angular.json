@@ -33,6 +33,7 @@
                         ],
                         "styles": [
                             "src/styles.scss",
+                            "node_modules/boxicons/css/boxicons.min.css",
                             "node_modules/grapesjs/dist/css/grapes.min.css"
                         ],
                         "scripts": [

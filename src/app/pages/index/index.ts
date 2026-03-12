@@ -1,37 +1,11 @@
-import { AfterViewInit, OnDestroy, Component } from "@angular/core";
-import grapesjs from 'grapesjs';
+import { Component } from "@angular/core";
 
-// declare var grapesjs: any;
-// var newsLetterPlugin = require('grapesjs-plugin-newsletter');
 @Component({
     selector: 'app-index',
     standalone: true,
     imports: [],
-    template: `
-    <div>
-        <div class="card">
-            <div id="gjs" class="relative overflow-hidden h-80 bg-primary text-primary-contrast flex flex-col"> 
-            </div>
-        </div>
-    </div>`,
+    template: ``,
     styleUrl: ``,
     providers:[]
 })
-export class Index implements AfterViewInit, OnDestroy {
-    editor: any;
-    ngAfterViewInit () {
-        this.editor = grapesjs.init({
-            container : '#gjs',
-            components: '<div class="txt-red">Hello world!</div>',
-            style: '.txt-red{color: red}',
-            height: '100vh',
-            width: 'auto',
-            fromElement: true,
-        });
-    }
-    ngOnDestroy() {
-    if (this.editor) {
-      this.editor.destroy();
-    }
-  }
-}
+export class Index {}

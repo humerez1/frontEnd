@@ -6,8 +6,17 @@ export const appRoutes: Routes = [
         path: '',
         component: AppLayout,
         children: [
-            { path: '', data: { breadcrumb: 'Index' }, loadComponent:() => import('@/pages/index/index').then(c => c.Index) },
+            {
+                path: '',
+                data: { breadcrumb: 'Index' },
+                loadComponent:() => import('@/pages/index/index').then(c => c.Index)
+            },
         ]
+    },
+    {
+        path: 'template',
+        component: AppLayout,
+        loadChildren: () => import('@/pages/editor/editor.routes')
     }
 ];
 /*[
